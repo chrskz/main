@@ -1,4 +1,4 @@
-import { Github, Linkedin } from 'lucide-react'
+import { BriefcaseBusiness, Code2 } from 'lucide-react'
 import { siteConfig } from '../config/site'
 
 export function Footer() {
@@ -14,7 +14,7 @@ export function Footer() {
             aria-label="LinkedIn"
             className="text-[#a1a1aa] transition-colors hover:text-[#f4f4f5]"
           >
-            <Linkedin className="h-4 w-4" aria-hidden="true" />
+            <BriefcaseBusiness className="h-4 w-4" aria-hidden="true" />
           </a>
           <a
             href={siteConfig.githubUrl}
@@ -23,7 +23,7 @@ export function Footer() {
             aria-label="GitHub"
             className="text-[#a1a1aa] transition-colors hover:text-[#f4f4f5]"
           >
-            <Github className="h-4 w-4" aria-hidden="true" />
+            <Code2 className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>
       </div>
