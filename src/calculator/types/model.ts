@@ -39,6 +39,8 @@ export type KvCachePrecision = 'FP32' | 'FP16' | 'BF16' | 'Q8_0' | 'Q4_0'
 export interface ModelSpec {
   id: string
   name: string
+  /** Optional display group label for selectors (e.g. "Qwen 3.5", "Gemma 4"). */
+  family?: string
   architecture: string
   modelClass: ModelClass
   /** Total parameters in billions (B). */

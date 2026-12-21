@@ -38,6 +38,28 @@ export function HomePage() {
         </div>
       </section>
 
+      {/* Calculator Highlight */}
+      <section className="border-t border-[#2a2a2f] pt-10">
+        <h2 className="text-xs font-medium uppercase tracking-wider text-[#8c8c96]">
+          LLM Inference Calculator
+        </h2>
+        <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-[#d4d4d8]">
+          I built this to test and plan LLMs across different devices without
+          spending time guessing what fits. Check weight memory, KV cache
+          growth, VRAM vs. system RAM split, and runtime compatibility from
+          either your hardware or a target model.
+        </p>
+        <div className="mt-4">
+          <Link
+            to="/llm-calculator"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8fb0dc] hover:text-[#b4cceb]"
+          >
+            Open LLM Inference Calculator
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          </Link>
+        </div>
+      </section>
+
       {/* Active Projects & Portfolio */}
       <section className="border-t border-[#2a2a2f] pt-10">
         <h2 className="text-xs font-medium uppercase tracking-wider text-[#8c8c96]">
@@ -98,27 +120,6 @@ export function HomePage() {
             optimizing local inference, building apps around models, and
             learning how everything fits together more efficiently.
           </p>
-        </div>
-      </section>
-
-      {/* Calculator Highlight */}
-      <section className="border-t border-[#2a2a2f] pt-10">
-        <h2 className="text-xs font-medium uppercase tracking-wider text-[#8c8c96]">
-          LLM Inference Calculator
-        </h2>
-        <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-[#d4d4d8]">
-          Estimate model weight memory, KV cache growth, GPU VRAM vs. system RAM
-          allocation, and runtime compatibility across consumer and workstation
-          hardware.
-        </p>
-        <div className="mt-4">
-          <Link
-            to="/llm-calculator"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8fb0dc] hover:text-[#b4cceb]"
-          >
-            Open Inference calculator
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-          </Link>
         </div>
       </section>
 

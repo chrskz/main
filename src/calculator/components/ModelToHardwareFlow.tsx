@@ -96,10 +96,32 @@ export function ModelToHardwareFlow() {
               value={modelId}
               onChange={(e) => setModelId(e.target.value)}
             >
-              {MODEL_PRESETS.map((m) => (
-                <option key={m.id} value={m.id}>
-                  {m.name} ({m.modelClass === 'moe' ? 'MoE' : 'Dense'}, {m.totalParamsB}B)
-                </option>
+              {Array.from(
+                MODEL_PRESETS.reduce((groups, model) => {
+                  const group = model.family ?? 'Other'
+                  const list = groups.get(group) ?? []
+                  list.push(model)
+                  groups.set(group, list)
+                  return groups
+                }, new Map<string, typeof MODEL_PRESETS>()),
+              ).map(([family, models]) => (
+                <optgroup key={family} label={family}>
+                  {models.map((m) => {
+                    const kind =
+                      m.modelClass === 'moe'
+                        ? 'MoE'
+                        : m.modelClass === 'hybrid'
+                          ? m.activeParamsB
+                            ? 'Hybrid MoE'
+                            : 'Hybrid'
+                          : 'Dense'
+                    return (
+                      <option key={m.id} value={m.id}>
+                        {m.name} ({kind}, {m.totalParamsB}B)
+                      </option>
+                    )
+                  })}
+                </optgroup>
               ))}
               <option value="custom">Custom model (manual estimate)</option>
             </select>
