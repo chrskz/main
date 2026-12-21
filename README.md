@@ -21,8 +21,8 @@ I built this tool to make it easier for me to calculate and test LLMs across dif
 
 You don't need to fork or run this project locally to use it. Just head straight to the site:
 
-- **Calculator:** [chrskz.github.io/#/llm-calculator](https://chrskz.github.io/chriskz.github.io/#/llm-calculator)
-- **Portfolio & Projects:** [chrskz.github.io](https://chrskz.github.io/chriskz.github.io/)
-- **Blog & Notes:** [chrskz.github.io/#/blog](https://chrskz.github.io/chriskz.github.io/#/blog)
+- **Calculator:** [chrskz.github.io/main/llm-calculator](https://chrskz.github.io/chriskz.github.io/#/main/llm-calculator)
+- **Portfolio & Projects:** [chrskz.github.io/main](https://chrskz.github.io/chriskz.github.io/#/main)
+- **Blog & Notes:** [chrskz.github.io/main/blog](https://chrskz.github.io/chriskz.github.io/#/main/blog)
 
 If you spot an inaccurate estimate or have a suggestion, feel free to open an issue on this repository.
