@@ -162,3 +162,21 @@ describe('recommendHardwareTiers', () => {
     expect(tiers[1].vramGb).toBeLessThanOrEqual(tiers[2].vramGb)
   })
 })
+
+describe('GPU presets', () => {
+  it('includes current workstation families with unique usable specs', () => {
+    const ids = GPU_PRESETS.map((gpu) => gpu.id)
+    expect(new Set(ids).size).toBe(ids.length)
+    for (const id of [
+      'radeon-ai-pro-r9700-32gb',
+      'radeon-ai-pro-r9600-32gb',
+      'rtx-pro-6000-blackwell-96gb',
+      'rtx-pro-4000-blackwell-24gb',
+      'rtx-a2000-12gb',
+    ]) {
+      const gpu = GPU_PRESETS.find((item) => item.id === id)
+      expect(gpu?.vramGb).toBeGreaterThan(0)
+      expect(gpu?.supportedBackends.length).toBeGreaterThan(0)
+    }
+  })
+})
